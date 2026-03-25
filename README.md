@@ -1,5 +1,11 @@
 # vcr-llm
 
+[![PyPI](https://img.shields.io/pypi/v/vcr-llm)](https://pypi.org/project/vcr-llm/)
+[![Python](https://img.shields.io/pypi/pyversions/vcr-llm)](https://pypi.org/project/vcr-llm/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Tests](https://img.shields.io/badge/tests-109%20passing-brightgreen)]()
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-orange)]()
+
 Record and replay LLM API conversations for deterministic testing. Zero deps. 14 providers.
 
 ## The Problem
@@ -163,6 +169,19 @@ Human-readable JSONL. One turn per line. Git-diff friendly.
 - Sequential matching assumes deterministic call order
 - Model version changes make recordings stale — re-record when upgrading
 - Streaming responses are replayed as non-streaming (content is identical)
+
+## Part of the Agent Toolkit
+
+vcr-llm is part of a suite of zero-dependency Python tools for the AI agent era:
+
+| Tool | What it does |
+|------|-------------|
+| **[ghostlines](https://github.com/crithstudio-hash/ghostlines)** | Find code your team merged but never understood |
+| **[agent-circuit](https://github.com/crithstudio-hash/agent-circuit)** | Circuit breaker for agent tool calls |
+| **[agent-guard](https://github.com/crithstudio-hash/agent-guard)** | Block prompt injection and path traversal at the tool boundary |
+| **[agent-bill](https://github.com/crithstudio-hash/agent-bill)** | Track LLM costs with itemized receipts |
+| **[crowdllm](https://github.com/crithstudio-hash/crowdllm)** | Multi-model voting for better answers |
+| **[singleflight-agents](https://github.com/crithstudio-hash/singleflight-agents)** | Deduplicate parallel agent tool calls |
 
 ## License
 
